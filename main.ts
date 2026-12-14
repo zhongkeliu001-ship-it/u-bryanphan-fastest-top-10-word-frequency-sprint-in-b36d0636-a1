@@ -1,4 +1,6 @@
 // Fastest Top-10 Word Frequency Sprint in Node.
+// Exact counts only: hash hits are always verified byte-for-byte, so
+// colliding words (and 'constructor') can never merge.
 // Reads the only file in /input, writes /output/<id>.out.
 // Plain JavaScript (Node 22 runs main.ts by stripping types; none are used).
 //
