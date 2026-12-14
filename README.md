@@ -1,5 +1,9 @@
 # Fastest Top-10 Word Frequency Sprint in Node
 
+[![Fastest Top-10 Word Frequency Sprint](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636.svg)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636)
+[![Rank](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/zhongkeliu001-ship-it/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636-a1/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636)
+[![Reward](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/zhongkeliu001-ship-it/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636-a1/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636)
+
 `main.ts` (plain JavaScript, Node 22 standard library only) reads the only
 file in `/input` and writes the ten most frequent words to
 `/output/<id>.out`, one `word count` line each: count descending, ties in
